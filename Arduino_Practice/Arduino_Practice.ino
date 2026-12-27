@@ -1,13 +1,15 @@
 
 
+int inputPin = 8;
+
 void setup() {
   // put your setup code here, to run once:
+  pinMode(inputPin, INPUT_PULLUP);
   Serial.begin(9600);
-
 
 }
 void loop() {
   // put your main code here, to run repeatedly:
-  Serial.println("WAHST APP");
-  delay(1000);
+  Serial.println(digitalRead(inputPin));
+  delay(100);
 }
